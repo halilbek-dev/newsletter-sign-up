@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+<body>
+  <main id="main">
+    <!-- Sign-up form start -->
+
+    <section class="section-1">
+      <h1 class="title">Stay updated!</h1>
+
+      <p class="desc-1">Join 60,000+ product managers receiving monthly updates on:</p>
+
+      <p class="desc-2"><img src="./assets/images/icon-list.svg" class="tick">Product discovery and building what matters</p>
+      <p class="desc-2"><img src="./assets/images/icon-list.svg" class="tick">Measuring to ensure updates are a success</p>
+      <p class="desc-2"><img src="./assets/images/icon-list.svg" class="tick">And much more!</p>
+
+      <form class="contact" method="post" onsubmit="successMassege()">
+        <p class="desc-3">Email address</p>
+        <input type="email" class="input" placeholder="email@company.com" required />
+        <input type="submit" class="subscribe-newsletter"
+        value="Subscribe to monthly newsletter" >
+      </form>
+
+    </section>
+
+    <section class="section-2">
+      <img src="./assets/images/illustration-sign-up-desktop.svg" class="sign-up-image">
+    </section>
+
+    <!-- Sign-up form end -->
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
